@@ -1,4 +1,4 @@
-# Desafio-felipao-dio-3
+# Desafio do Felipão DIO 03
 Escrevendo as classes de um jogo - Classe de Herói e Sistema de Ataque
 ---------------------------------------------------------------------
 Objetivo: Aplicar conceitos de JavaScript, como:
